@@ -1,3 +1,3 @@
 Welcome to the Rome wiki!
 
-Rome is the live simulator
+Rome is a live simulator
